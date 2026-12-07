@@ -51,7 +51,7 @@
     <PackageVersion Include="Scriban" Version="7.6.1" />
     <PackageVersion Include="Serilog.Sinks.Console" Version="6.1.1" />
     <PackageVersion Include="Serilog.Sinks.MSBuild" Version="1.6.0" />
-    <PackageVersion Include="Serilog" Version="4.4.1" />
+    <PackageVersion Include="Serilog" Version="4.4.2" />
     <PackageVersion Include="Sigourney.Build" Version="0.5.0" />
     <PackageVersion Include="Sigourney" Version="0.5.0" />
     <PackageVersion Include="System.Security.Cryptography.Pkcs" Version="11.0.0" />
